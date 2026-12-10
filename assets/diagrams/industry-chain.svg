@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="480" viewBox="0 0 1160 480" font-family="'PingFang SC','Microsoft YaHei','Helvetica Neue',sans-serif">
+<title>FDE 站在哪：AI 落地产业链的中间层</title>
+<defs><filter id="ds" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#0F172A" flood-opacity="0.12"/></filter></defs>
+<rect width="1160" height="480" fill="#FFFFFF"/>
+<text x="40" y="32" font-size="18" font-weight="bold" font-style="normal" fill="#0F172A" text-anchor="start">FDE 站在哪：AI 落地产业链的中间层</text>
+<rect x="60" y="90" width="300" height="300" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+<rect x="460" y="90" width="240" height="300" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+<rect x="800" y="90" width="300" height="300" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+<rect x="60" y="410" width="1040" height="52" rx="8" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+<path d="M360,180 L456,180" fill="none" stroke="#0284C7" stroke-width="2" marker-end="url(#arr0)"/>
+<rect x="370.0" y="169.0" width="76" height="18" fill="#FFFFFF"/>
+<text x="408.0" y="184.0" font-size="11" font-weight="normal" font-style="normal" fill="#0284C7" text-anchor="middle">能力输出</text>
+<path d="M456,300 L360,300" fill="none" stroke="#0284C7" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr0)"/>
+<rect x="370.0" y="289.0" width="76" height="18" fill="#FFFFFF"/>
+<text x="408.0" y="304.0" font-size="11" font-weight="normal" font-style="normal" fill="#0284C7" text-anchor="middle">现场情报反哺</text>
+<path d="M700,180 L796,180" fill="none" stroke="#0284C7" stroke-width="2" marker-end="url(#arr0)"/>
+<rect x="710.0" y="169.0" width="76" height="18" fill="#FFFFFF"/>
+<text x="748.0" y="184.0" font-size="11" font-weight="normal" font-style="normal" fill="#0284C7" text-anchor="middle">可用系统交付</text>
+<path d="M796,300 L700,300" fill="none" stroke="#0284C7" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr0)"/>
+<rect x="710.0" y="289.0" width="76" height="18" fill="#FFFFFF"/>
+<text x="748.0" y="304.0" font-size="11" font-weight="normal" font-style="normal" fill="#0284C7" text-anchor="middle">真实痛苦回流</text>
+<text x="80" y="118" font-size="14" font-weight="bold" font-style="normal" fill="#0F172A" text-anchor="start">模型层 · 能力过剩</text>
+<text x="80" y="148" font-size="12" font-weight="normal" font-style="normal" fill="#475569" text-anchor="start">GPT · Claude · Qwen · DeepSeek</text>
+<text x="80" y="176" font-size="12" font-weight="normal" font-style="normal" fill="#475569" text-anchor="start">benchmark 竞赛：90 分起步</text>
+<text x="80" y="210" font-size="12" font-weight="normal" font-style="italic" fill="#475569" text-anchor="start">但它们不进客户现场</text>
+<text x="480" y="118" font-size="14" font-weight="bold" font-style="normal" fill="#0F172A" text-anchor="start">交付层 · FDE</text>
+<text x="480" y="150" font-size="12" font-weight="normal" font-style="normal" fill="#0284C7" text-anchor="start">需求考古（11 章）</text>
+<text x="480" y="176" font-size="12" font-weight="normal" font-style="normal" fill="#0284C7" text-anchor="start">30 天上线（13 章）</text>
+<text x="480" y="202" font-size="12" font-weight="normal" font-style="normal" fill="#0284C7" text-anchor="start">评估闭环（10 章）</text>
+<text x="480" y="228" font-size="12" font-weight="normal" font-style="normal" fill="#0284C7" text-anchor="start">沉淀反哺（14 章）</text>
+<text x="480" y="268" font-size="12" font-weight="bold" font-style="normal" fill="#0F172A" text-anchor="start">全链条唯一对</text>
+<text x="480" y="290" font-size="12" font-weight="bold" font-style="normal" fill="#0F172A" text-anchor="start">「指标变了」</text>
+<text x="480" y="318" font-size="12" font-weight="bold" font-style="normal" fill="#0F172A" text-anchor="start">负责的环节</text>
+<text x="820" y="118" font-size="14" font-weight="bold" font-style="normal" fill="#0F172A" text-anchor="start">业务层 · 95% 失败</text>
+<text x="820" y="148" font-size="12" font-weight="normal" font-style="normal" fill="#475569" text-anchor="start">电信 · 制造 · 政务 · 金融</text>
+<text x="820" y="176" font-size="12" font-weight="normal" font-style="normal" fill="#475569" text-anchor="start">扫描件 / 权限墙 / 背 KPI</text>
+<text x="820" y="210" font-size="12" font-weight="normal" font-style="italic" fill="#475569" text-anchor="start">demo 95 分，落地不及格</text>
+<text x="580" y="60" font-size="13" font-weight="bold" font-style="normal" fill="#0284C7" text-anchor="middle">部署鸿沟就塌在这一层</text>
+<text x="580" y="434" font-size="12" font-weight="normal" font-style="normal" fill="#0284C7" text-anchor="middle">模型层按能力定价，业务层按结果付费——中间的翻译工作没有标准化交付物，FDE 就是那个翻译层</text>
+</svg>
